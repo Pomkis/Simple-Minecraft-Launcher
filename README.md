@@ -8,13 +8,13 @@ The main files are downloaded from the mojang servers
 audio - resources.zip - https://www.mediafire.com/file/i0vdl8tj6crdv7j/resources.zip/file
 
 ## download info
-### bin:
+### bin
 https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl/2.9.0/lwjgl-2.9.0.jar
 https://libraries.minecraft.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar
 https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl_util/2.9.0/lwjgl_util-2.9.0.jar
 https://launcher.mojang.com/v1/objects/465378c9dc2f779ae1d6e8046ebc46fb53a57968/client.jar
 
-### natives:
+### natives
 - Windows
 https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.0/lwjgl-platform-2.9.0-natives-windows.jar
 https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar
@@ -25,7 +25,7 @@ https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-pla
 https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.0/lwjgl-platform-2.9.0-natives-osx.jar
 https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar
 
-### other:
+### other
 server.jar client.jar - https://mcversions.net/download/1.5.2
 OptiFine_1.5.2_HD_U_D5 - https://optifine.net/adloadx?f=OptiFine_1.5.2_HD_U_D5.zip
 forge-1.5.2-7.8.1.738-universal - https://files.minecraftforge.net/net/minecraftforge/forge/index_1.5.2.html
