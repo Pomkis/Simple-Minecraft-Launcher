@@ -2,7 +2,7 @@
 Simple minecraft launcher\
 \
 This is a simple minecraft launcher that works up to version 1.5.2\
-The minecraft minecraft.jar comes with built-in opifiine and ely.by skins when downloaded\
+The minecraft minecraft.jar comes with built-in opifine and ely.by skins when downloaded\
 The main files are downloaded from the mojang servers\
 
 audio - resources.zip - https://www.mediafire.com/file/i0vdl8tj6crdv7j/resources.zip/file\
